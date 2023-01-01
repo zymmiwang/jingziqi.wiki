@@ -1,2 +1,2 @@
-0.6.8
+0.6.9
 https://39-165-137-111.d.123pan.cn:30443/123-663/5dadafb4/1813338359-0/5dadafb4cc95f12d77e58fbd9323d297?v=2&t=1670666184&s=0fe9a4464fcbcd26997d47bf27c0cf6d&filename=jingziqi-0.6.7-setup.exe&d=35ff6712
